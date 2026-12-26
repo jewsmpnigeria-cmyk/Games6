@@ -1,4 +1,4 @@
--- GoldHub | Flip for Profit (Aurora UI)
+-- GoldHub | shit script someone made🤦🤦
 if not game:IsLoaded() then
     game.Loaded:Wait()
 end
